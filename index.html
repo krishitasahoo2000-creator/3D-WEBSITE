@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techfest 30 - Time Machine</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Main 3D Canvas -->
+    <canvas id="canvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">TECHFEST 30</div>
+        <ul class="nav-links">
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#robotics">Robotics</a></li>
+            <li><a href="#future">Future</a></li>
+            <li><a href="#impact">Impact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+        <p>Initializing Time Portal...</p>
+    </div>
+
+    <!-- Landing Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay">
+            <h1 class="hero-title">TECHFEST 30</h1>
+            <p class="hero-subtitle">Journey Through Time</p>
+            <button class="cta-button">Explore →</button>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="section" id="timeline">
+        <div class="section-content">
+            <h2>30 Years of Innovation</h2>
+            <p>Scroll to explore key milestones in Techfest history</p>
+        </div>
+    </section>
+
+    <!-- Robotics Zone Section -->
+    <section class="section" id="robotics">
+        <div class="section-content">
+            <h2>AI & Robotics Zone</h2>
+            <p>Interactive 3D visualization of cutting-edge technology</p>
+        </div>
+    </section>
+
+    <!-- Future City Section -->
+    <section class="section" id="future">
+        <div class="section-content">
+            <h2>The Future of Techfest</h2>
+            <p>A glimpse into tomorrow's innovations</p>
+        </div>
+    </section>
+
+    <!-- Global Impact Section -->
+    <section class="section" id="impact">
+        <div class="section-content">
+            <h2>Global Impact & Reach</h2>
+            <p>Connected to innovators worldwide</p>
+        </div>
+    </section>
+
+    <!-- Information Panels -->
+    <div class="info-panel" id="infoPanel">
+        <button class="close-btn" id="closePanel">×</button>
+        <div class="panel-content">
+            <h3 id="panelTitle">Object Information</h3>
+            <p id="panelDescription">Hover over objects to learn more about Techfest innovations.</p>
+        </div>
+    </div>
+
+    <!-- Milestone Cards -->
+    <div class="milestone-card" id="milestone1" data-year="1996">
+        <div class="milestone-year">1996</div>
+        <p>The Beginning - Techfest Inception</p>
+    </div>
+
+    <div class="milestone-card" id="milestone2" data-year="2005">
+        <div class="milestone-year">2005</div>
+        <p>First International Participation</p>
+    </div>
+
+    <div class="milestone-card" id="milestone3" data-year="2015">
+        <div class="milestone-year">2015</div>
+        <p>Robot Race Championship Debut</p>
+    </div>
+
+    <div class="milestone-card" id="milestone4" data-year="2026">
+        <div class="milestone-year">2026</div>
+        <p>AI Summit & Neural Networks</p>
+    </div>
+
+    <!-- HUD Elements -->
+    <div class="hud">
+        <div class="hud-panel">
+            <div class="hud-title">SYSTEM STATUS</div>
+            <div class="hud-item">Portal: <span class="active">ACTIVE</span></div>
+            <div class="hud-item">Timeline: <span id="timelineProgress">0%</span></div>
+            <div class="hud-item">Objects: <span id="objectCount">0</span></div>
+        </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+        <p>SCROLL TO EXPLORE</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
